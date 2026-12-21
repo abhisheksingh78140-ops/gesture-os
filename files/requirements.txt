@@ -1,0 +1,9 @@
+# Use Python 3.10 or 3.11 (MediaPipe 0.10.14 does not support newer versions)
+numpy<2
+opencv-python
+mediapipe==0.10.14
+PySide6
+pyautogui
+Pillow
+scikit-learn
+# optional, for brightness control:  pip install screen-brightness-control
